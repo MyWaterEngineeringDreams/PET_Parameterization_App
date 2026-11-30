@@ -1,7 +1,7 @@
-# Nakdong Drought Explorer
+# PET Parameterization on Drought Dynamics and Reservoir Exposure
 
-Interactive companion to the manuscript on how the potential-evapotranspiration (PET) formulation changes drought
-severity, trends and agricultural reservoir exposure in the Nakdong River Basin, Korea (ERA5 0.25°, 1981–2025).
+Interactive companion to the manuscript on how the potential-evapotranspiration (PET) parameterization changes drought
+severity, trends and agricultural reservoir exposure in the Nakdong River Basin, Korea (1981–2025).
 Manuscript under review.
 
 | Tab | Content |
@@ -23,10 +23,5 @@ streamlit run Code/app.py
 
 ## Deploy (Streamlit Community Cloud)
 
-Repository: this folder, branch `main`, main file `Code/app.py`. Keep the app private and invite reviewers by email.
+Repository: this folder, branch `main`, main file `Code/app.py`. 
 
-## Update the data
-
-After rerunning the workflow (`python run_all.py` in the full project), copy `Outputs/app/*.nc`,
-`Outputs/app/*.geojson` and `Outputs/tables/{01_PET_evaluation.xlsx, 02_SPEI_evaluation.xlsx,
-05_Subbasin_Reservoir.xlsx, reservoir_cells.csv}` into this repository and push.
